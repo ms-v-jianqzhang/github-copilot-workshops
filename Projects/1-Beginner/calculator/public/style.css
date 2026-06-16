@@ -1,0 +1,112 @@
+:root {
+  --bg: #1b1f2a;
+  --calc-bg: #262b3a;
+  --display-bg: #11141d;
+  --key-bg: #343b4f;
+  --key-hover: #404862;
+  --op-bg: #f4a23b;
+  --op-hover: #ffb556;
+  --func-bg: #5a6172;
+  --func-hover: #6b7283;
+  --text: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+.calculator {
+  width: 320px;
+  background: var(--calc-bg);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+
+.display {
+  background: var(--display-bg);
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  text-align: right;
+  min-height: 88px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.expression {
+  color: #8b93a7;
+  font-size: 0.95rem;
+  min-height: 1.2em;
+  word-break: break-all;
+}
+
+.result {
+  color: var(--text);
+  font-size: 2.4rem;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.key {
+  border: none;
+  border-radius: 12px;
+  padding: 18px 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--key-bg);
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.05s ease;
+}
+
+.key:hover {
+  background: var(--key-hover);
+}
+
+.key:active {
+  transform: translateY(1px);
+}
+
+.key--op {
+  background: var(--op-bg);
+  color: #1b1f2a;
+}
+
+.key--op:hover {
+  background: var(--op-hover);
+}
+
+.key--func {
+  background: var(--func-bg);
+}
+
+.key--func:hover {
+  background: #6b7283;
+}
+
+.key--equals {
+  background: var(--op-bg);
+  color: #1b1f2a;
+}
+
+.key--equals:hover {
+  background: var(--op-hover);
+}

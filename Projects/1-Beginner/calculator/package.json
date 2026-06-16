@@ -1,0 +1,15 @@
+{
+  "name": "node-calculator",
+  "version": "1.0.0",
+  "description": "A browser-based calculator served by a zero-dependency Node.js server. Supports basic arithmetic, order of operations (PEMDAS), and edge-case handling.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "calculator",
+    "nodejs",
+    "beginner"
+  ],
+  "license": "MIT"
+}
